@@ -32,7 +32,7 @@ function Navbar() {
 function Character() {
   return (
     <img
-      src="/brenda.png"
+      src={`${import.meta.env.BASE_URL}brenda.png`}
       alt="Brenda Bustamante"
       className="float w-[320px] md:w-[380px] lg:w-[420px] h-auto select-none pointer-events-none -mb-2"
       style={{ filter: 'drop-shadow(0 25px 25px rgba(0,0,0,0.45))' }}
